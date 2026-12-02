@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: 26
           cache: yarn
-      - run: yarn install --frozen-lockfile --non-ineractive
+      - run: yarn install --frozen-lockfile --non-interactive
       - name: Deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -57,7 +57,7 @@ jobs:
         with:
           node-version: 26
           cache: yarn
-      - run: yarn install --frozen-lockfile --non-ineractive
+      - run: yarn install --frozen-lockfile --non-interactive
       - run: echo "Running release job"
       - name: Deploy
         env:
